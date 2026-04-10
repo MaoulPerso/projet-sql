@@ -1,0 +1,13 @@
+{
+  "name": "movie-db-faker",
+  "version": "1.0.0",
+  "description": "Fake data generator for movie database",
+  "main": "faker_insert.js",
+  "scripts": {
+    "start": "node faker_insert.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "sqlite3": "^5.1.7"
+  }
+}
